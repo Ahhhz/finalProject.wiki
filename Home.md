@@ -7,3 +7,4 @@ High Level Game Plan:
 2. Mobile web-page (not app - just HTML page with css) that will allow user to upload a photo from camera and push it out to the vision service
 3. If your OCR Service doesnt work via frontend, consider AWS or [WebTask](https://webtask.io/)
 4. Overlay the response with the photo - done.
+5. Add a simple word search (http://fusejs.io/)
